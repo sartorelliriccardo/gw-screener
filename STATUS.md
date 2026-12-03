@@ -1,14 +1,22 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-02 16:54 UTC**
+Ultimo aggiornamento: **2026-12-03 19:02 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 250 | 2026-12-02 16:46 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-02 16:46 UTC | ok |
-| Gorilla IR | 4 | 2026-12-02 16:46 UTC | ok |
+| Gorilla Technology | 250 | 2026-12-03 18:54 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-03 18:54 UTC | ok |
+| Gorilla IR | 4 | 2026-12-03 18:54 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
+2026-12-03 19:02 UTC · Gorilla Technology · pagina modificata
+
+- ~~Charlotte Tseng~~
+- ~~Senior Account Manager - Sales~~
+- **Bussara Huang**
+- **Account Manager**
 
 ### [Gorilla Technology | AI-powered Smart City Solutions & Technology](https://www.gorilla-technology.com/)
 2026-11-24 07:19 UTC · Gorilla Technology · pagina modificata
@@ -232,11 +240,6 @@ Ultimo aggiornamento: **2026-12-02 16:54 UTC**
 - **London Office**
 - **Global HQ, Client Impact & Business Development**
 - **Client Impact, R&D, and Global Admin Center**
-
-### [Annual Reports - Gorilla Technology](https://investors.gorilla-technology.com/annual-reports/)
-2026-11-02 21:23 UTC · Gorilla IR · pagina modificata
-
-- link tolto: https://continentalstock.com/
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._
