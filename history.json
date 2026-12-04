@@ -1242,5 +1242,35 @@
    "links_removed": [],
    "chrome": 0
   }
+ },
+ {
+  "ts": "2026-12-04T09:19:09+00:00",
+  "source": "Gorilla Technology",
+  "type": "PAGINA MODIFICATA",
+  "url": "https://www.gorilla-technology.com/about-us/global-footprint/",
+  "text": [
+   "- Pauline Su",
+   "- Director, HR & Admin",
+   "+ Brian Liu",
+   "+ Talent Acquisition Partner"
+  ],
+  "detail": {
+   "page_title": "Gorilla Technology | Global Footprint",
+   "title": null,
+   "desc": null,
+   "removed": [
+    "Pauline Su",
+    "Director, HR & Admin"
+   ],
+   "n_removed": 2,
+   "added": [
+    "Brian Liu",
+    "Talent Acquisition Partner"
+   ],
+   "n_added": 2,
+   "links_added": [],
+   "links_removed": [],
+   "chrome": 0
+  }
  }
 ]

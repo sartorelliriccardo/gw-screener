@@ -1,14 +1,22 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-03 19:02 UTC**
+Ultimo aggiornamento: **2026-12-04 09:19 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 250 | 2026-12-03 18:54 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-03 18:54 UTC | ok |
-| Gorilla IR | 4 | 2026-12-03 18:54 UTC | ok |
+| Gorilla Technology | 250 | 2026-12-04 09:12 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-04 09:12 UTC | ok |
+| Gorilla IR | 4 | 2026-12-04 09:12 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
+2026-12-04 09:19 UTC · Gorilla Technology · pagina modificata
+
+- ~~Pauline Su~~
+- ~~Director, HR & Admin~~
+- **Brian Liu**
+- **Talent Acquisition Partner**
 
 ### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
 2026-12-03 19:02 UTC · Gorilla Technology · pagina modificata
@@ -220,26 +228,6 @@ Ultimo aggiornamento: **2026-12-03 19:02 UTC**
 ### [Annual Reports - Gorilla Technology](https://investors.gorilla-technology.com/annual-reports/)
 2026-11-06 16:28 UTC · Gorilla IR · pagina modificata
 
-
-### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
-2026-11-03 07:09 UTC · Gorilla Technology · pagina modificata
-
-- ~~Client Impact, Research & Development, and Business Development Center~~
-- ~~Business Development Center~~
-- ~~Client Impact, Research & Development, and Business Development Center~~
-- ~~Client Impact & Business Development Center~~
-- ~~Client Impact & Business Development Center~~
-- ~~London Office - Headquarters~~
-- ~~Client Impact & Business Development Center~~
-- ~~Client Impact, Research & Development, and Global Administration Center~~
-- **R&D, Client Impact & Business Development**
-- **Business Development**
-- **R&D, Client Impact & Business Development**
-- **Business Development**
-- **Client Impact & Business Development**
-- **London Office**
-- **Global HQ, Client Impact & Business Development**
-- **Client Impact, R&D, and Global Admin Center**
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._
