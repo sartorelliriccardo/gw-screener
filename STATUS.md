@@ -1,14 +1,20 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-09 04:51 UTC**
+Ultimo aggiornamento: **2026-12-09 19:00 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 250 | 2026-12-09 04:44 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-09 04:44 UTC | ok |
-| Gorilla IR | 4 | 2026-12-09 04:44 UTC | ok |
+| Gorilla Technology | 250 | 2026-12-09 18:51 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-09 18:51 UTC | ok |
+| Gorilla IR | 4 | 2026-12-09 18:51 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
+2026-12-09 19:00 UTC · Gorilla Technology · pagina modificata
+
+- ~~3rd Floor, Josmans Complex, 8/5, Mc Nichols Road 3rd Ln, Chetpet, Chennai, Tamil Nadu 600031, India~~
+- **Unit No. 501, 5th Floor, Wing A, Old No.66, New No. 142, Phoenix One National Park, Velachery, Chennai, Chennai City Corporation, Tamil Nadu, India, 600042.**
 
 ### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
 2026-12-04 09:19 UTC · Gorilla Technology · pagina modificata
@@ -224,10 +230,6 @@ Ultimo aggiornamento: **2026-12-09 04:51 UTC**
 - link tolto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/08/24/q2-and-half-year-2026-financial-results/play
 - link tolto: https://www.mwcbarcelona.com/
 - link tolto: https://www.redchip.com/webinar/GRRR/83305104264
-
-### [Annual Reports - Gorilla Technology](https://investors.gorilla-technology.com/annual-reports/)
-2026-11-06 16:28 UTC · Gorilla IR · pagina modificata
-
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._

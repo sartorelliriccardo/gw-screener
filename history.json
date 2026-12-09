@@ -1272,5 +1272,31 @@
    "links_removed": [],
    "chrome": 0
   }
+ },
+ {
+  "ts": "2026-12-09T19:00:02+00:00",
+  "source": "Gorilla Technology",
+  "type": "PAGINA MODIFICATA",
+  "url": "https://www.gorilla-technology.com/about-us/global-footprint/",
+  "text": [
+   "- 3rd Floor, Josmans Complex, 8/5, Mc Nichols Road 3rd Ln, Chetpet, Chennai, Tamil Nadu 600031, India",
+   "+ Unit No. 501, 5th Floor, Wing A, Old No.66, New No. 142, Phoenix One National Park, Velachery, Chennai, Chennai City Corporation, Tamil Nadu, India, 600042."
+  ],
+  "detail": {
+   "page_title": "Gorilla Technology | Global Footprint",
+   "title": null,
+   "desc": null,
+   "removed": [
+    "3rd Floor, Josmans Complex, 8/5, Mc Nichols Road 3rd Ln, Chetpet, Chennai, Tamil Nadu 600031, India"
+   ],
+   "n_removed": 1,
+   "added": [
+    "Unit No. 501, 5th Floor, Wing A, Old No.66, New No. 142, Phoenix One National Park, Velachery, Chennai, Chennai City Corporation, Tamil Nadu, India, 600042."
+   ],
+   "n_added": 1,
+   "links_added": [],
+   "links_removed": [],
+   "chrome": 0
+  }
  }
 ]
