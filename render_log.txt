@@ -1,16 +1,13 @@
 https://investors.gorilla-technology.com/press-releases/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797012025784&_gaz=1&gcd=13l3l3l3l1 net::ERR_ABORTED
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za200zd870183551xf1&_p=1797012025784&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797067567436&_gaz=1&gcd=13l3l3l3l1 net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za200zd870183551xf1&_p=1797067567436&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
 tentativo 1: 94 link
 https://investors.gorilla-technology.com/events-presentations/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797012037302&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797067577899&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
 tentativo 1: 144 link
 https://investors.gorilla-technology.com/quarterly-results/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797012047383&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za200zd870183551xf1&_p=1797012047383&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
-  HTTP 404 https://investors.gorilla-technology.com/quarterly-results/_link.gif
-  HTTP 404 https://investors.gorilla-technology.com/quarterly-results/_pdf.gif
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797067590741&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
 tentativo 1: 122 link
 https://investors.gorilla-technology.com/annual-reports/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797012062935&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6c91v870183551za208zd870183551xf1&_p=1797067602370&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
 tentativo 1: 80 link
