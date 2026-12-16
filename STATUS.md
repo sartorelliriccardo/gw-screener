@@ -1,14 +1,39 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-15 17:09 UTC**
+Ultimo aggiornamento: **2026-12-16 08:07 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 250 | 2026-12-15 17:01 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-15 17:01 UTC | ok |
-| Gorilla IR | 4 | 2026-12-15 17:01 UTC | ok |
+| Gorilla Technology | 251 | 2026-12-16 08:00 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-16 08:00 UTC | ok |
+| Gorilla IR | 4 | 2026-12-16 08:00 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Preview Archives | Gorilla Technology](https://www.gorilla-technology.com/team/preview/)
+2026-12-16 08:07 UTC · Gorilla Technology · pagina modificata
+
+- link aggiunto: https://www.gorilla-technology.com/leadership/ahmed-khodeir
+
+### [Leaders Archives | Gorilla Technology](https://www.gorilla-technology.com/team/leaders/)
+2026-12-16 08:07 UTC · Gorilla Technology · pagina modificata
+
+- link aggiunto: https://www.gorilla-technology.com/leadership/ahmed-khodeir
+- link tolto: https://www.gorilla-technology.com/leadership/lakshminarayanan-seetharaman
+
+### [Ahmed Khodeir | Gorilla Technology](https://www.gorilla-technology.com/leadership/ahmed-khodeir/)
+2026-12-16 08:07 UTC · Gorilla Technology · nuova pagina
+
+
+### [Gorilla Technology | Leadership](https://www.gorilla-technology.com/about-us/leadership/)
+2026-12-16 08:07 UTC · Gorilla Technology · pagina modificata
+
+- **Ahmed Khodeir**
+- **Deputy Country Head of Egypt**
+- **Ahmed Khodeir**
+- **Deputy Country Head of Egypt**
+- **Ahmed Khodeir is a seasoned technology leader with over 19 years of experience in program management, business operations, and large-scale ICT infrastructure transformation. With extensive experience across defense, government, telecommunications, and technology sectors, Ahmed specializes in strategic planning, operational excellence, stakeholder management, and delivering complex, high-value technology programs. His leadership combines strong technical expertise and commercial awareness, with a proven track record of managing large-scale portfolios and driving successful business outcomes across Egypt and the Middle East. Ahmed joined Gorilla in October 2024 as PMO Director and currently serves as Deputy Country Head of Egypt, contributing to the company’s strategic direction and operational performance. He oversees a portfolio of complex technology programs focusing on strategic governance, business alignment, operational efficiency, and stakeholder engagement. His responsibilities include establishing project governance frameworks, leading multidisciplinary teams, strengthening customer relationships, and ensuring the successful execution of strategic programs within the defense and government sectors. From 2019 to 2024, Ahmed held progressive leadership positions at Benya Systems, part of Benya Capital Holding, within its defense sector. He directed a portfolio exceeding hundreds of millions of dollars, including the deployment of three of the largest data centers in Egypt and Africa. His responsibilities included managing strategic programs, coordinating more than 30 international technology providers, overseeing multidisciplinary teams, and engaging senior stakeholders. His leadership supported the delivery of critical national ICT infrastructure projects. From 2011 to 2018, Ahmed served in regional leadership positions at Tawasol Telecom, overseeing project operations and business performance across Qatar, Oman, and the UAE. Ahmed began his career in telecommunications engineering and progressed into technical leadership, project management, and presales consulting. He contributed to major network infrastructure and telecommunications projects involving global technology providers, including Huawei, Ericsson, Alcatel-Lucent, and ZTE. These early experiences established his foundation in technology delivery, customer engagement, and operational leadership. Ahmed earned a bachelor’s Degree in Electronics and Communications Engineering and holds an MBA in Small and Medium Enterprises, along with a Diploma in Professional Project Management. Outside of his professional pursuits, Ahmed enjoys reading and exploring the imaginative world of science fiction, which fuels his curiosity, creativity, and passion for continuous learning.**
+- **https://www.linkedin.com/in/ahmed-k-6a534240/**
 
 ### [Gorilla Technology | Global Footprint](https://www.gorilla-technology.com/about-us/global-footprint/)
 2026-12-09 19:00 UTC · Gorilla Technology · pagina modificata
@@ -178,58 +203,6 @@ Ultimo aggiornamento: **2026-12-15 17:09 UTC**
 - link aggiunto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl173407.pdf
 - link tolto: https://investors.gorilla-technology.com/gorilla-technology-group-inc-announces-pricing-of-125-million-senior-unsecured-convertible-bond-offering-to-commence-neutradc-batam-project-in-indonesia
 - link tolto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl168173.pdf
-
-### [Quarterly Results - Gorilla Technology](https://investors.gorilla-technology.com/quarterly-results/)
-2026-11-09 15:04 UTC · Gorilla IR · pagina modificata
-
-
-### [Press Releases - Gorilla Technology](https://investors.gorilla-technology.com/press-releases/)
-2026-11-09 15:04 UTC · Gorilla IR · pagina modificata
-
-
-### [Events & Presentations - Gorilla Technology](https://investors.gorilla-technology.com/events-presentations/)
-2026-11-09 15:04 UTC · Gorilla IR · pagina modificata
-
-- **There are currently no events to display.**
-- **Investor Presentation**
-- **October 22, 2026 October 23, 2026**
-- **Edge AI Taipei 2026**
-- **Location: Taipei, Taiwan**
-- **Add to Outlook**
-- **Add to Google**
-- **Event Link**
-- link aggiunto: https://d2ghdaxqb194v2.cloudfront.net/2980/201933.pdf#sha=DDB67B805C62B73A
-- link aggiunto: https://event.webcasts.com/starthere.jsp?ei=1762358&tp_key=51247244e9
-- link aggiunto: https://investors.gorilla-technology.com/events-presentations/=AddToLink2=
-- link aggiunto: https://taipei2026.edgeaifoundation.org/
-- link aggiunto: https://www.computextaipei.com.tw/en/index.html
-- link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/03/02/fiscal-year-2025-financial-results/play
-- link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/05/27/q1-2026-financial-results/play
-- link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/08/24/q2-and-half-year-2026-financial-results/play
-- link aggiunto: https://www.mwcbarcelona.com/
-- link aggiunto: https://www.redchip.com/webinar/GRRR/83305104264
-
-### [Events & Presentations - Gorilla Technology](https://investors.gorilla-technology.com/events-presentations/)
-2026-11-07 03:51 UTC · Gorilla IR · pagina modificata
-
-- ~~There are currently no events to display.~~
-- ~~Investor Presentation~~
-- ~~October 22, 2026 October 23, 2026~~
-- ~~Edge AI Taipei 2026~~
-- ~~Location: Taipei, Taiwan~~
-- ~~Add to Outlook~~
-- ~~Add to Google~~
-- ~~Event Link~~
-- link tolto: https://d2ghdaxqb194v2.cloudfront.net/2980/201933.pdf#sha=DDB67B805C62B73A
-- link tolto: https://event.webcasts.com/starthere.jsp?ei=1762358&tp_key=51247244e9
-- link tolto: https://investors.gorilla-technology.com/events-presentations/=AddToLink2=
-- link tolto: https://taipei2026.edgeaifoundation.org/
-- link tolto: https://www.computextaipei.com.tw/en/index.html
-- link tolto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/03/02/fiscal-year-2025-financial-results/play
-- link tolto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/05/27/q1-2026-financial-results/play
-- link tolto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/08/24/q2-and-half-year-2026-financial-results/play
-- link tolto: https://www.mwcbarcelona.com/
-- link tolto: https://www.redchip.com/webinar/GRRR/83305104264
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._
