@@ -1,22 +1,12 @@
 https://investors.gorilla-technology.com/press-releases/
-  HTTP 504 https://investors.gorilla-technology.com/press-releases/
-tentativo 1: 0 link
-  HTTP 504 https://investors.gorilla-technology.com/press-releases/
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1v870183551za208zd870183551xf1&_p=1797548527196&_gaz=1&gcd=13l3l3l3l1 net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1v870183551za200zd870183551xf1&_p=1797548527196&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
+tentativo 1: 94 link
 https://investors.gorilla-technology.com/events-presentations/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg0v870183551za208zd870183551xf1&_p=1797535329206&_gaz=1&gcd=13l3l3l3l1 net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1v870183551za208zd870183551xf1&_p=1797548537742&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
 tentativo 1: 144 link
 https://investors.gorilla-technology.com/quarterly-results/
-  HTTP 504 https://investors.gorilla-technology.com/press-releases/
-  HTTP 504 https://investors.gorilla-technology.com/quarterly-results/
-tentativo 1: 0 link
-  HTTP 504 https://investors.gorilla-technology.com/quarterly-results/
-tentativo 2: 0 link
-  HTTP 504 https://investors.gorilla-technology.com/quarterly-results/
-tentativo 3: 0 link
+tentativo 1: 122 link
 https://investors.gorilla-technology.com/annual-reports/
-  HTTP 504 https://investors.gorilla-technology.com/annual-reports/
-tentativo 1: 0 link
-  HTTP 504 https://investors.gorilla-technology.com/annual-reports/
-tentativo 2: 0 link
-  HTTP 504 https://investors.gorilla-technology.com/annual-reports/
-tentativo 3: 0 link
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1v870183551za208zd870183551xf1&_p=1797548558242&gcd=13l3l3l3l1l1&npa= net::ERR_ABORTED
+tentativo 1: 80 link
