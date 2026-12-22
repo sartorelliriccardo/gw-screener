@@ -1394,5 +1394,38 @@
    "links_removed": [],
    "chrome": 0
   }
+ },
+ {
+  "ts": "2026-12-22T15:19:13+00:00",
+  "source": "EDGAR Gorilla",
+  "type": "NUOVO DOCUMENTO SEC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/xslEFFECTX01/primary_doc.xml",
+  "text": [
+   "EFFECT del 2026-12-21",
+   "punti (items): ,,",
+   "allegato: https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/9999999995-26-003911.txt",
+   "allegato: https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/primary_doc.xml"
+  ],
+  "detail": {
+   "page_title": "EFFECT: ,,",
+   "sec": {
+    "form": "EFFECT",
+    "date": "2026-12-21",
+    "items": ",,",
+    "desc": "",
+    "acc": "9999999995-26-003911",
+    "index": "https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/9999999995-26-003911-index.htm",
+    "docs": [
+     {
+      "name": "9999999995-26-003911.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/9999999995-26-003911.txt"
+     },
+     {
+      "name": "primary_doc.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/primary_doc.xml"
+     }
+    ]
+   }
+  }
  }
 ]

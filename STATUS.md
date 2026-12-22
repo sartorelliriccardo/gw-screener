@@ -1,14 +1,18 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-22 07:11 UTC**
+Ultimo aggiornamento: **2026-12-22 15:19 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 251 | 2026-12-22 07:00 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-22 07:00 UTC | ok |
-| Gorilla IR | 4 | 2026-12-22 07:00 UTC | ok |
+| Gorilla Technology | 251 | 2026-12-22 15:10 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-22 15:10 UTC | ok |
+| Gorilla IR | 4 | 2026-12-22 09:20 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [EFFECT: ,,](https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/xslEFFECTX01/primary_doc.xml)
+2026-12-22 15:19 UTC · EDGAR Gorilla · nuovo documento sec
+
 
 ### [Preview Archives | Gorilla Technology](https://www.gorilla-technology.com/team/preview/)
 2026-12-16 08:07 UTC · Gorilla Technology · pagina modificata
@@ -183,26 +187,6 @@ Ultimo aggiornamento: **2026-12-22 07:11 UTC**
 - link aggiunto: https://www.b2i.us/profiles/investor/SetReminder.asp?M=ec&ID=14656
 - link aggiunto: https://www.b2i.us/profiles/investor/SetReminder2.asp?M=ec&ID=14656
 - link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/11/19/q3-2026-financial-results/play
-
-### [Press Releases - Gorilla Technology](https://investors.gorilla-technology.com/press-releases/)
-2026-11-16 22:50 UTC · Gorilla IR · pagina modificata
-
-- ~~15~~
-- ~~Jul~~
-- ~~2026~~
-- ~~Gorilla Technology Group Inc. Announces Pricing of $125 Million Senior Unsecured Convertible Bond Offering to Commence NeutraDC Batam Project in Indonesia~~
-- ~~PDF Version~~
-- ~~London, United Kingdom--(Newsfile Corp. - July 15, 2026) - Gorilla Technology Group Inc. (NASDAQ: GR...~~
-- **16**
-- **Nov**
-- **2026**
-- **Gorilla Technology to Host Third Quarter Financial Results Conference Call on November 19 at 4:30 p.m. ET**
-- **PDF Version**
-- **London, United Kingdom--(Newsfile Corp. - November 16, 2026) - Gorilla Technology Group Inc. (NASDAQ...**
-- link aggiunto: https://investors.gorilla-technology.com/gorilla-technology-to-host-third-quarter-financial-results-conference-call-on-november-19-at-430-p-m-et
-- link aggiunto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl173407.pdf
-- link tolto: https://investors.gorilla-technology.com/gorilla-technology-group-inc-announces-pricing-of-125-million-senior-unsecured-convertible-bond-offering-to-commence-neutradc-batam-project-in-indonesia
-- link tolto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl168173.pdf
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._
