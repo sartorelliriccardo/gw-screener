@@ -1,12 +1,12 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-23 01:35 UTC**
+Ultimo aggiornamento: **2026-12-23 07:59 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 251 | 2026-12-23 01:27 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-23 01:27 UTC | ok |
-| Gorilla IR | 4 | 2026-12-23 01:27 UTC | ok |
+| Gorilla Technology | 251 | 2026-12-23 07:50 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-23 07:50 UTC | ok |
+| Gorilla IR | 4 | 2026-12-23 02:00 UTC | ok |
 
 ## Ultime modifiche rilevate
 
