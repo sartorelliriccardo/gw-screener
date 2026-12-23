@@ -2920,7 +2920,7 @@
    "pages": {
     "https://investors.gorilla-technology.com/press-releases/": {
      "lastmod": "",
-     "checked": 1798040590.3155012,
+     "checked": 1798060548.095999,
      "etag": null,
      "lm": null,
      "hash": "47eea93091abf2e26be38e30686a56430fb49fd2",
@@ -2928,7 +2928,7 @@
     },
     "https://investors.gorilla-technology.com/events-presentations/": {
      "lastmod": "",
-     "checked": 1798040590.3155012,
+     "checked": 1798060548.095999,
      "etag": null,
      "lm": null,
      "hash": "48929f83219dab4dcbe4925af7bb3d3b378d5386",
@@ -2936,7 +2936,7 @@
     },
     "https://investors.gorilla-technology.com/quarterly-results/": {
      "lastmod": "",
-     "checked": 1798040590.3155012,
+     "checked": 1798060548.095999,
      "etag": null,
      "lm": null,
      "hash": "c9a45d62f0d5ea09fb77f35d6fd4c5956f11eaaf",
@@ -2944,7 +2944,7 @@
     },
     "https://investors.gorilla-technology.com/annual-reports/": {
      "lastmod": "",
-     "checked": 1798040590.3155012,
+     "checked": 1798060548.095999,
      "etag": null,
      "lm": null,
      "hash": "84da6dc8f3992e8e4e122e8e73767ad7229779ba",
@@ -3142,6 +3142,7 @@
   },
   "EDGAR": {
    "seen": [
+    "0001213900-26-132447",
     "9999999995-26-003911",
     "0001213900-26-124564",
     "0001437749-26-037713",
@@ -3200,8 +3201,7 @@
     "0001213900-25-037703",
     "0001213900-25-032339",
     "0001213900-25-026420",
-    "0001213900-25-011487",
-    "0001213900-25-000942"
+    "0001213900-25-011487"
    ],
    "ready": true,
    "cik": "0001903145"

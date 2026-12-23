@@ -1427,5 +1427,37 @@
     ]
    }
   }
+ },
+ {
+  "ts": "2026-12-23T21:17:35+00:00",
+  "source": "EDGAR Gorilla",
+  "type": "NUOVO DOCUMENTO SEC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/ea0316460-6k_gorilla.htm",
+  "text": [
+   "6-K del 2026-12-23 REPORT OF FOREIGN PRIVATE ISSUER",
+   "allegato: https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/0001213900-26-132447.txt",
+   "allegato: https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/ea0316460-6k_gorilla.htm"
+  ],
+  "detail": {
+   "page_title": "6-K: REPORT OF FOREIGN PRIVATE ISSUER",
+   "sec": {
+    "form": "6-K",
+    "date": "2026-12-23",
+    "items": "",
+    "desc": "REPORT OF FOREIGN PRIVATE ISSUER",
+    "acc": "0001213900-26-132447",
+    "index": "https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/0001213900-26-132447-index.htm",
+    "docs": [
+     {
+      "name": "0001213900-26-132447.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/0001213900-26-132447.txt"
+     },
+     {
+      "name": "ea0316460-6k_gorilla.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/ea0316460-6k_gorilla.htm"
+     }
+    ]
+   }
+  }
  }
 ]

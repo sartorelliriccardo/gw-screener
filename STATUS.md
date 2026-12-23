@@ -1,14 +1,18 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-23 15:52 UTC**
+Ultimo aggiornamento: **2026-12-23 21:17 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
 | Gorilla Technology | 251 | 2026-12-23 15:43 UTC | ok |
 | Gorilla Tech Capital | 112 | 2026-12-23 15:43 UTC | ok |
-| Gorilla IR | 4 | 2026-12-23 15:43 UTC | ok |
+| Gorilla IR | 4 | 2026-12-23 21:15 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [6-K: REPORT OF FOREIGN PRIVATE ISSUER](https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/ea0316460-6k_gorilla.htm)
+2026-12-23 21:17 UTC · EDGAR Gorilla · nuovo documento sec
+
 
 ### [EFFECT: ,,](https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/xslEFFECTX01/primary_doc.xml)
 2026-12-22 15:19 UTC · EDGAR Gorilla · nuovo documento sec
@@ -173,19 +177,6 @@ Ultimo aggiornamento: **2026-12-23 15:52 UTC**
 
 - **Third Quarter 2026**
 - **Earnings Call**
-- link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/11/19/q3-2026-financial-results/play
-
-### [Events & Presentations - Gorilla Technology](https://investors.gorilla-technology.com/events-presentations/)
-2026-11-16 22:50 UTC · Gorilla IR · pagina modificata
-
-- ~~There are currently no events to display.~~
-- **November 19, 2026 January 1, 1900 04:30 PM Eastern**
-- **Gorilla Technology to Host Third Quarter 2026 Financial Results Conference Call**
-- **Add to Outlook**
-- **Add to Google**
-- **Webcast Link**
-- link aggiunto: https://www.b2i.us/profiles/investor/SetReminder.asp?M=ec&ID=14656
-- link aggiunto: https://www.b2i.us/profiles/investor/SetReminder2.asp?M=ec&ID=14656
 - link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/11/19/q3-2026-financial-results/play
 
 
