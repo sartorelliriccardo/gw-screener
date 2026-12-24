@@ -1,14 +1,20 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-24 16:32 UTC**
+Ultimo aggiornamento: **2026-12-24 21:30 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 251 | 2026-12-24 16:23 UTC | ok |
+| Gorilla Technology | 251 | 2026-12-24 21:28 UTC | ok |
 | Gorilla Tech Capital | 112 | 2026-12-24 16:23 UTC | ok |
-| Gorilla IR | 4 | 2026-12-24 16:23 UTC | ok |
+| Gorilla IR | 4 | 2026-12-24 21:28 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Events & Presentations - Gorilla Technology](https://investors.gorilla-technology.com/events-presentations/)
+2026-12-24 21:30 UTC · Gorilla IR · pagina modificata
+
+- ~~Featured Presentations~~
+- **Featured Presentation & Videos**
 
 ### [6-K: REPORT OF FOREIGN PRIVATE ISSUER](https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/ea0316460-6k_gorilla.htm)
 2026-12-23 21:17 UTC · EDGAR Gorilla · nuovo documento sec
@@ -171,13 +177,6 @@ Ultimo aggiornamento: **2026-12-24 16:32 UTC**
 ### [Richa Ishita | Gorilla Technology](https://www.gorilla-technology.com/leadership/richa-ishita/)
 2026-11-19 07:18 UTC · Gorilla Technology · nuova pagina
 
-
-### [Quarterly Results - Gorilla Technology](https://investors.gorilla-technology.com/quarterly-results/)
-2026-11-16 22:50 UTC · Gorilla IR · pagina modificata
-
-- **Third Quarter 2026**
-- **Earnings Call**
-- link aggiunto: https://www.gowebcasting.com/events/gorilla-technology-group/2026/11/19/q3-2026-financial-results/play
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._

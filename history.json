@@ -1459,5 +1459,31 @@
     ]
    }
   }
+ },
+ {
+  "ts": "2026-12-24T21:30:06+00:00",
+  "source": "Gorilla IR",
+  "type": "PAGINA MODIFICATA",
+  "url": "https://investors.gorilla-technology.com/events-presentations/",
+  "text": [
+   "- Featured Presentations",
+   "+ Featured Presentation & Videos"
+  ],
+  "detail": {
+   "page_title": "Events & Presentations - Gorilla Technology",
+   "title": null,
+   "desc": null,
+   "removed": [
+    "Featured Presentations"
+   ],
+   "n_removed": 1,
+   "added": [
+    "Featured Presentation & Videos"
+   ],
+   "n_added": 1,
+   "links_added": [],
+   "links_removed": [],
+   "chrome": 0
+  }
  }
 ]
