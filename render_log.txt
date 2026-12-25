@@ -1,13 +1,10 @@
 https://investors.gorilla-technology.com/press-releases/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za208zd870183551xf1&_p=1798147699009&_gaz=1&gcd=13l3l3l3 net::ERR_ABORTED
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za200zd870183551xf1&_p=1798147699009&gcd=13l3l3l3l1l1&np net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za208zd870183551xf1&_p=1798163028453&_gaz=1&gcd=13l3l3l3 net::ERR_ABORTED
 tentativo 1: 93 link
 https://investors.gorilla-technology.com/events-presentations/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za208zd870183551xf1&_p=1798147707589&gcd=13l3l3l3l1l1&np net::ERR_ABORTED
 tentativo 1: 144 link
 https://investors.gorilla-technology.com/quarterly-results/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za208zd870183551xf1&_p=1798147715891&gcd=13l3l3l3l1l1&np net::ERR_ABORTED
 tentativo 1: 121 link
 https://investors.gorilla-technology.com/annual-reports/
-  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za208zd870183551xf1&_p=1798147723886&gcd=13l3l3l3l1l1&np net::ERR_ABORTED
+  FALLITA https://analytics.google.com/g/collect?v=2&tid=G-KBYP3WZ1T5&gtm=45je6cg1h1v870183551za208zd870183551xf1&_p=1798163053213&gcd=13l3l3l3l1l1&np net::ERR_ABORTED
 tentativo 1: 79 link
