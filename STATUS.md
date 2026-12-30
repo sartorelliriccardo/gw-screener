@@ -1,14 +1,23 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-30 01:18 UTC**
+Ultimo aggiornamento: **2026-12-30 08:45 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 251 | 2026-12-29 19:53 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-29 19:53 UTC | ok |
-| Gorilla IR | 4 | 2026-12-30 01:18 UTC | ok |
+| Gorilla Technology | 252 | 2026-12-30 08:34 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-30 08:34 UTC | ok |
+| Gorilla IR | 4 | 2026-12-30 08:34 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Preview Archives | Gorilla Technology](https://www.gorilla-technology.com/team/preview/)
+2026-12-30 08:45 UTC · Gorilla Technology · pagina modificata
+
+- link aggiunto: https://www.gorilla-technology.com/leadership/anamika-sinha
+
+### [Anamika Sinha | Gorilla Technology](https://www.gorilla-technology.com/leadership/anamika-sinha/)
+2026-12-30 08:45 UTC · Gorilla Technology · nuova pagina
+
 
 ### [Events & Presentations - Gorilla Technology](https://investors.gorilla-technology.com/events-presentations/)
 2026-12-24 21:30 UTC · Gorilla IR · pagina modificata
@@ -169,14 +178,6 @@ Ultimo aggiornamento: **2026-12-30 01:18 UTC**
 - link aggiunto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl173512.pdf
 - link tolto: https://investors.gorilla-technology.com/gorilla-announces-delivery-of-cvr-payment-notice-2
 - link tolto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl168216.pdf
-
-### [Preview Archives | Gorilla Technology](https://www.gorilla-technology.com/team/preview/)
-2026-11-19 07:18 UTC · Gorilla Technology · nuova pagina
-
-
-### [Richa Ishita | Gorilla Technology](https://www.gorilla-technology.com/leadership/richa-ishita/)
-2026-11-19 07:18 UTC · Gorilla Technology · nuova pagina
-
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._

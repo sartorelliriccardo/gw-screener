@@ -1485,5 +1485,42 @@
    "links_removed": [],
    "chrome": 0
   }
+ },
+ {
+  "ts": "2026-12-30T08:45:22+00:00",
+  "source": "Gorilla Technology",
+  "type": "NUOVA PAGINA",
+  "url": "https://www.gorilla-technology.com/leadership/anamika-sinha/",
+  "text": [
+   "titolo: «Anamika Sinha | Gorilla Technology»",
+   "1342 caratteri di testo"
+  ],
+  "detail": {
+   "page_title": "Anamika Sinha | Gorilla Technology",
+   "chars": 1342
+  }
+ },
+ {
+  "ts": "2026-12-30T08:45:22+00:00",
+  "source": "Gorilla Technology",
+  "type": "PAGINA MODIFICATA",
+  "url": "https://www.gorilla-technology.com/team/preview/",
+  "text": [
+   "link aggiunti: https://www.gorilla-technology.com/leadership/anamika-sinha"
+  ],
+  "detail": {
+   "page_title": "Preview Archives | Gorilla Technology",
+   "title": null,
+   "desc": null,
+   "removed": [],
+   "n_removed": 0,
+   "added": [],
+   "n_added": 0,
+   "links_added": [
+    "https://www.gorilla-technology.com/leadership/anamika-sinha"
+   ],
+   "links_removed": [],
+   "chrome": 0
+  }
  }
 ]
