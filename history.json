@@ -1522,5 +1522,42 @@
    "links_removed": [],
    "chrome": 0
   }
+ },
+ {
+  "ts": "2026-12-31T03:11:34+00:00",
+  "source": "Gorilla Technology",
+  "type": "NUOVA PAGINA",
+  "url": "https://www.gorilla-technology.com/leadership/sze-chan/",
+  "text": [
+   "titolo: «Sze Chan | Gorilla Technology»",
+   "1337 caratteri di testo"
+  ],
+  "detail": {
+   "page_title": "Sze Chan | Gorilla Technology",
+   "chars": 1337
+  }
+ },
+ {
+  "ts": "2026-12-31T03:11:34+00:00",
+  "source": "Gorilla Technology",
+  "type": "PAGINA MODIFICATA",
+  "url": "https://www.gorilla-technology.com/team/preview/",
+  "text": [
+   "link aggiunti: https://www.gorilla-technology.com/leadership/sze-chan"
+  ],
+  "detail": {
+   "page_title": "Preview Archives | Gorilla Technology",
+   "title": null,
+   "desc": null,
+   "removed": [],
+   "n_removed": 0,
+   "added": [],
+   "n_added": 0,
+   "links_added": [
+    "https://www.gorilla-technology.com/leadership/sze-chan"
+   ],
+   "links_removed": [],
+   "chrome": 0
+  }
  }
 ]

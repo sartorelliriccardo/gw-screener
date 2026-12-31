@@ -1,14 +1,23 @@
 # Gorilla Watch
 
-Ultimo aggiornamento: **2026-12-30 22:25 UTC**
+Ultimo aggiornamento: **2026-12-31 03:11 UTC**
 
 | Sito | Pagine | Ultimo controllo | Stato |
 |---|---|---|---|
-| Gorilla Technology | 252 | 2026-12-30 16:29 UTC | ok |
-| Gorilla Tech Capital | 112 | 2026-12-30 16:29 UTC | ok |
-| Gorilla IR | 4 | 2026-12-30 22:25 UTC | ok |
+| Gorilla Technology | 253 | 2026-12-31 03:00 UTC | ok |
+| Gorilla Tech Capital | 112 | 2026-12-31 03:00 UTC | ok |
+| Gorilla IR | 4 | 2026-12-31 03:00 UTC | ok |
 
 ## Ultime modifiche rilevate
+
+### [Preview Archives | Gorilla Technology](https://www.gorilla-technology.com/team/preview/)
+2026-12-31 03:11 UTC · Gorilla Technology · pagina modificata
+
+- link aggiunto: https://www.gorilla-technology.com/leadership/sze-chan
+
+### [Sze Chan | Gorilla Technology](https://www.gorilla-technology.com/leadership/sze-chan/)
+2026-12-31 03:11 UTC · Gorilla Technology · nuova pagina
+
 
 ### [Preview Archives | Gorilla Technology](https://www.gorilla-technology.com/team/preview/)
 2026-12-30 08:45 UTC · Gorilla Technology · pagina modificata
@@ -154,30 +163,6 @@ Ultimo aggiornamento: **2026-12-30 22:25 UTC**
 2026-11-19 23:47 UTC · Gorilla IR · pagina modificata
 
 - link aggiunto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl173512.pdf
-
-### [Earnings Release](https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl173512.pdf)
-2026-11-19 23:47 UTC · Gorilla IR · nuovo file
-
-
-### [Press Releases - Gorilla Technology](https://investors.gorilla-technology.com/press-releases/)
-2026-11-19 21:54 UTC · Gorilla IR · pagina modificata
-
-- ~~17~~
-- ~~Jul~~
-- ~~2026~~
-- ~~Gorilla Announces Delivery of CVR Payment Notice~~
-- ~~PDF Version~~
-- ~~London, United Kingdom--(Newsfile Corp. - July 17, 2026) - Gorilla Technology Group Inc. (NASDA...~~
-- **19**
-- **Nov**
-- **2026**
-- **Gorilla Technology Exceeds All Previous Quarterly Revenue Performance with US$69.5 Million in Q3 2026, Surging 163% Year on Year**
-- **PDF Version**
-- **- Q3 revenue accelerated 39% sequentially and exceeded the upper end of the Company's reve...**
-- link aggiunto: https://investors.gorilla-technology.com/gorilla-technology-exceeds-all-previous-quarterly-revenue-performance-with-us69-5-million-in-q3-2026-surging-163-year-on-year
-- link aggiunto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl173512.pdf
-- link tolto: https://investors.gorilla-technology.com/gorilla-announces-delivery-of-cvr-payment-notice-2
-- link tolto: https://s3.amazonaws.com/b2icontent.irpass.cc/2980/rl168216.pdf
 
 
 _Strumento personale. Non è consulenza finanziaria: verificare sui documenti originali._
